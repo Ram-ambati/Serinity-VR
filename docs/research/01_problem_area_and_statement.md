@@ -1,0 +1,17 @@
+### SECTION 01: PROBLEM AREA & PROBLEM STATEMENT
+
+#### 1. System Classification
+* **Super System:** Mental Healthcare Systems, Psychiatric Digital Therapeutics, and Affective Computing.
+* **Sub-System (Focus Area):** Virtual Reality Exposure Therapy (VRET) integrated with Real-Time Physiological Sensing (ECG/PPG, GSR), Biofeedback Visualisation, and Closed-Loop Scenario Adaptation.
+
+#### 2. Detailed Problem Description
+Anxiety disorders—including Social Anxiety Disorder (SAD), Public Speaking Anxiety (PSA), Generalized Anxiety Disorder (GAD), and specific phobias—are chronic, debilitating mental health conditions. Grounded in cognitive-behavioral principles, exposure therapy is the gold-standard intervention, wherein patients repeatedly confront feared stimuli in a controlled manner to facilitate extinction learning and disrupt catastrophic cognitive cycles.
+
+However, traditional clinical delivery models face critical structural barriers:
+1. **Episodic Mismatch & Access Bottlenecks:** Conventional therapy relies on episodic clinical consultations separated by weeks, failing to monitor or intervene during real-time physiological distress spikes. Furthermore, global shortages of trained specialists, high financial costs, geographic constraints, and social stigma prevent over 60% of affected individuals from receiving timely care.
+2. **Limitations of Static VRET:** While standard Virtual Reality Exposure Therapy (VRET) provides immersive 3D simulations that improve patient willingness compared to *in vivo* exposure, most commercial and clinical VRET software remains static. Pre-programmed scenarios cannot adjust exposure difficulty dynamically to a user's fluctuating emotional state, risking either overexposure (which causes severe distress or dropouts) or underexposure (which yields sub-therapeutic anxiety habituation).
+3. **The Subjective-Physiological Disconnect in Biofeedback:** Integrating biofeedback into VRET allows users to observe or regulate autonomic reactivity. However, randomized controlled trials (RCTs) reveal a major clinical paradox: while real-time biofeedback significantly reduces *objective physiological arousal* (e.g., Heart Rate, Frontal Alpha Asymmetry), it does **not** reliably produce superior reductions in *subjective self-reported anxiety* (e.g., Liebowitz Social Anxiety Scale [LSAS], Public Speaking Anxiety Scale [PSAS]) compared to non-biofeedback VRET.
+4. **Unvalidated Biosignals & Lack of Low-Cost Standardization:** Existing adaptive proposals frequently rely on expensive multi-channel EEG systems or unvalidated biosignals (such as blood oxygen saturation, \(\text{SpO}_2\)), creating high setup friction and questionable clinical utility.
+
+#### 3. Preliminary Problem Statement
+Anxiety disorders affect 301 million people worldwide, but traditional exposure therapy suffers from specialist shortages, high costs, and episodic self-reported assessments. Although Virtual Reality Exposure Therapy (VRET) effectively reduces fear (\(g = -1.39\)), static VR protocols cannot adapt to real-time physiological distress. Furthermore, existing biofeedback integrations significantly reduce objective autonomic arousal but fail to reliably translate those reductions into subjective anxiety relief. A low-cost, open-source closed-loop VR prototype integrating validated biosignals (HR/HRV, GSR) is needed to evaluate hybrid feedback mechanisms and bridge the subjective-physiological disconnect.
